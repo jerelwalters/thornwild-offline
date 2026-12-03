@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+coverage/
+test-results/
+playwright-report/
+.cache/
+__pycache__/
+.venv/
+venv/
+build/
+.env
+.env.*

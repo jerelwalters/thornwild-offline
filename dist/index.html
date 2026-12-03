@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1714" />
+  <meta name="description" content="Gather supplies, build a camp, master your weapons, and cross five wilds in an original survival adventure." />
+  <title>Thornwild — The Long Crossing</title>
+  <link rel="stylesheet" href="style.css?v=0.5.1-rewards" />
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24"><path d="M4 7h4l2-3h5l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="icon-sword" viewBox="0 0 32 32"><path d="m10 23 17-19 2-1-1 5-16 17M5 21l8 7M3 29l5-5M5 31l-4-4"/></symbol>
+    <symbol id="icon-hammer" viewBox="0 0 32 32"><path d="m14 12 9 8M12 7l7-5 11 12-6 6zM16 17 5 29l-3-3 11-12"/></symbol>
+    <symbol id="icon-bow" viewBox="0 0 32 32"><path d="M7 3c18 4 18 22 0 26L18 16zM5 16h25m-5-4 5 4-5 4"/></symbol>
+    <symbol id="icon-staff" viewBox="0 0 32 32"><path d="m7 30 13-19M11 24l-3-2M15 18l-3-2M18 12c-6-4-2-11 4-10 8 2 5 12-1 10-4-2-1-7 2-5"/></symbol>
+    <symbol id="icon-armor" viewBox="0 0 32 32"><path d="m10 3-6 3-2 8 6 2 1-5v12l-2 6 8 1 1-6 1 6 8-1-2-6V11l1 5 6-2-2-8-6-3c-2 6-10 6-12 0zM9 17c4 3 10 3 14 0"/></symbol>
+    <symbol id="icon-salvage" viewBox="0 0 32 32"><path d="m13 3 6 0 1 4 4 2 4-1 3 5-3 3v4l3 3-3 5-4-1-4 2-1 3h-6l-1-3-4-2-4 1-3-5 3-3v-4l-3-3 3-5 4 1 4-2z"/><circle cx="16" cy="18" r="5"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="1"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 28 28"><path d="M14 7C10 3 4 4 3 5v19c4-2 8-1 11 1 3-2 7-3 11-1V5c-2-1-7-2-11 2zm0 0v18M18 10h3M18 14h3"/></symbol>
+    <symbol id="icon-crossed" viewBox="0 0 28 28"><path d="m5 3 20 20M3 5l2-2 5 3 12 14M20 19l5 5M18 23l5-5M23 3 3 23M25 5l-2-2-5 3L6 20M8 19l-5 5M10 23l-5-5"/></symbol>
+    <symbol id="icon-dash" viewBox="0 0 24 24"><path d="m13 3-8 11h7l-1 7 8-12h-7z"/></symbol>
+    <symbol id="icon-parry" viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-5 8-8 10-3-2-8-5-8-10V6zM8 12l3 3 5-6"/></symbol>
+    <symbol id="icon-exit" viewBox="0 0 24 24"><path d="M9 4H4v16h5M11 12h10m-4-4 4 4-4 4"/></symbol>
+    <symbol id="icon-pack" viewBox="0 0 24 24"><path d="M8 5V3h8v2M6 7h12l2 14H4zM6 12h12M9 10v5M15 10v5"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 28 28"><path d="m14 2 3 9 9 3-9 3-3 9-3-9-9-3 9-3zM24 1v5m-2-2h4"/></symbol>
+    <symbol id="icon-wood" viewBox="0 0 28 28"><path d="m5 22 16-16 5 5-16 16zM3 19 19 3l5 5M6 19l5 5M20 6l5 5"/><ellipse cx="6" cy="22" rx="3" ry="4" transform="rotate(-40 6 22)"/></symbol>
+    <symbol id="icon-stone" viewBox="0 0 28 28"><path d="m3 20 4-12 11-5 7 9-2 12H8zM7 8l7 6 11-2M3 20l11-6 9 10M14 14l4-11"/></symbol>
+    <symbol id="icon-ore" viewBox="0 0 28 28"><path d="m4 22 2-13 6 6 3-13 8 7 2 14-11 3zM15 2l-1 24M6 9l3 15M23 9l-9 17"/></symbol>
+    <symbol id="icon-food" viewBox="0 0 28 28"><path d="M14 9c-13-9-15 10-5 16 3 2 4-1 5-1s3 3 6 1c10-7 8-24-6-16zM14 9V3m0 3c1-4 7-5 10-3-1 4-7 5-10 3"/></symbol>
+    <symbol id="icon-fire" viewBox="0 0 28 28"><path d="M13 2c3 7-3 8-3 13 0 3 1 5 4 6-2-5 6-6 5-13 12 13 5 18-5 18C2 26 0 16 7 9c0 6 2 6 3 6-1-5 5-8 3-13z"/></symbol>
+    <symbol id="icon-forge" viewBox="0 0 28 28"><path d="M3 10h23l-5 6h-5v5l4 4H6l4-4v-5H7zM11 5h11M14 2h5"/></symbol>
+    <symbol id="icon-boss" viewBox="0 0 28 28"><path d="M7 9C1 9 1 3 2 2c1 4 4 4 7 3M21 9c6 0 6-6 5-7-1 4-4 4-7 3M7 8c0-4 14-4 14 0v8l-4 4-1 6h-4l-1-6-4-4zM10 11l2 2m6-2-2 2M12 18h4"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <div class="app-shell">
+    <header class="site-header">
+      <button type="button" id="menu-button" class="wordmark" aria-label="Open main menu" title="Main menu">THORNWILD</button>
+      <p class="tagline">The Long Crossing</p>
+      <div class="header-actions">
+        <button type="button" id="pack-button" class="pack-button" aria-label="Open pack and camp" title="Pack and camp (B)" aria-controls="camp-panel" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#icon-pack"/></svg><span>Pack <kbd>B</kbd></span></button>
+        <button type="button" id="sound-button" class="icon-button" aria-label="Enable sound" title="Enable sound" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-sound"/></svg></button>
+        <button type="button" id="pause-button" class="icon-button" aria-label="Pause game" title="Pause game (Esc)"><svg class="icon" aria-hidden="true"><use href="#icon-pause"/></svg></button>
+      </div>
+    </header>
+    <main class="expedition-layout">
+      <section id="arena" class="arena" aria-label="The expedition">
+        <canvas id="game" tabindex="0" aria-label="Thornwild survival arena">Thornwild requires Canvas. Move with WASD, attack with J, parry with R, dash with Space, and use your skill with Q.</canvas>
+        <div class="arena-vignette" aria-hidden="true"></div><div class="arena-frame" aria-hidden="true"></div>
+        <div class="arena-hud">
+          <div class="player-meters">
+            <div class="health-hud"><div class="meter-caption"><span class="eyebrow">Health</span><span id="progression-level" class="progression-readout" aria-label="Character level 1 of 150">Lv1 / 150</span></div><div class="meter-row"><div class="health-meter resource-meter" role="meter" aria-label="Health" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="health-fill"></div></div><span id="health-text">100 / 100</span></div></div>
+            <div class="stamina-hud"><div class="meter-caption"><span class="eyebrow">Stamina</span><span id="progression-coins" class="progression-readout progression-coins" aria-label="Coins: 0 copper">0c</span></div><div class="meter-row"><div class="stamina-meter resource-meter" role="meter" aria-label="Stamina" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="stamina-fill"></div></div><span id="stamina-text">100 / 100</span></div></div>
+          </div>
+          <div class="biome-heading"><span class="heading-flourish" aria-hidden="true"></span><h2 id="biome-title">The Verdant Wilds</h2><span class="heading-flourish" aria-hidden="true"></span></div>
+          <button type="button" id="camera-button" class="camera-button" title="Change camera (C)" aria-label="Change camera angle"><svg class="icon" aria-hidden="true"><use href="#icon-camera"/></svg><span>Top-down <kbd>C</kbd></span></button>
+          <div class="expedition-meta"><span id="mobile-objective">0 / 8 · Warden sleeps</span><span id="buff-status">No food buff</span></div>
+          <div class="combat-status">
+            <div id="combo-chain" class="combo-chain" role="group" aria-label="Tap to chain">
+              <div class="chain-pips" aria-hidden="true"><b data-chain-step="1" data-state="idle">1</b><b data-chain-step="2" data-state="idle">2</b><b data-chain-step="3" data-state="idle">3</b></div>
+              <span id="combo-text">Tap to chain</span><span id="queue-text" hidden></span>
+            </div>
+            <div class="practice-hud"><span id="practice-label">Sword Lv1 · 0 / 20 XP</span><div id="practice-meter" class="practice-meter" role="progressbar" aria-label="Sword practice" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></div>
+            <span id="parry-status">Parry [R]</span><span id="dash-status">Dash ready</span><span id="ability-status">Skill ready</span>
+          </div>
+          <div id="boss-hud" class="boss-hud" hidden><span id="boss-name">The Briar Warden</span><div class="boss-meter" role="meter" aria-label="Warden health" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div id="boss-fill"></div></div></div>
+          <div id="reward-feed" class="reward-feed" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+        </div>
+        <div id="overlay" class="overlay"><div class="overlay-content">
+          <span class="panel-knot" aria-hidden="true">◇</span>
+          <h1 id="overlay-title">Gather. Forge. Survive.</h1>
+          <p id="overlay-copy">Build your camp. Master your weapons. Defeat the wardens.</p>
+          <div id="relic-choices" class="relic-choices" role="group" aria-label="Choose a relic" hidden></div>
+          <p id="save-status" class="save-status" role="status" aria-live="polite">Progress saves automatically in this browser.</p>
+          <button type="button" id="start-button" class="primary-button">Begin the crossing</button>
+          <button type="button" id="new-expedition-button" class="new-expedition-button" hidden>New expedition</button>
+          <div id="restart-confirmation" class="restart-confirmation" role="group" aria-labelledby="restart-title" hidden>
+            <h2 id="restart-title">Start a fresh expedition?</h2>
+            <p>This replaces the current map, supplies and expedition progress. Your persistent character, weapon levels, owned items and wallet are kept.</p>
+            <div class="restart-actions"><button type="button" id="confirm-new-button" class="outline-button">Start fresh</button><button type="button" id="keep-expedition-button" class="outline-button">Keep expedition</button></div>
+          </div>
+          <div class="ornament-divider" aria-hidden="true"><span>◇</span></div>
+          <p id="overlay-hint" class="overlay-hint">WASD move · Click to chain · R parry · Space dodge</p>
+        </div></div>
+        <div id="notice" class="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+        <p id="level-label" class="level-label">01 / The Verdant Wilds</p>
+        <div class="compass" aria-hidden="true"><span class="compass-n">N</span><span class="compass-e">E</span><span class="compass-s">S</span><span class="compass-w">W</span><div class="compass-ring"><span class="compass-rose">✧</span></div></div>
+        <div id="touch-controls" class="touch-controls" aria-label="Touch game controls">
+          <div class="touch-combat">
+            <div id="joystick" class="joystick" role="group" aria-label="Drag to move"><span class="joystick-mark mark-up" aria-hidden="true">▴</span><span class="joystick-mark mark-right" aria-hidden="true">▸</span><span class="joystick-mark mark-down" aria-hidden="true">▾</span><span class="joystick-mark mark-left" aria-hidden="true">◂</span><span id="joystick-knob" class="joystick-knob"></span></div>
+            <div class="touch-actions">
+              <button type="button" data-touch="parry" class="touch-action touch-parry" aria-label="Parry" aria-describedby="parry-touch-status"><svg class="icon" aria-hidden="true"><use href="#icon-parry"/></svg><span>Parry</span><small id="parry-touch-status">Ready</small></button>
+              <button type="button" data-touch="dash" class="touch-action touch-dash" aria-label="Dash"><svg class="icon" aria-hidden="true"><use href="#icon-dash"/></svg><span>Dash</span></button>
+              <button type="button" data-touch="ability" class="touch-action touch-skill" aria-label="Weapon skill"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg><span>Skill</span></button>
+              <button type="button" data-touch="attack" class="touch-action touch-attack" aria-label="Attack"><svg class="icon" aria-hidden="true"><use href="#icon-sword"/></svg><span>Attack</span></button>
+            </div>
+          </div>
+          <div class="mobile-hotbar">
+            <div class="mobile-weapons" role="group" aria-label="Choose weapon">
+              <button type="button" data-weapon="sword" class="weapon-choice active" aria-label="Sword" title="Sword" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon-sword"/></svg><span>1</span></button>
+              <button type="button" data-weapon="hammer" class="weapon-choice" aria-label="Hammer" title="Hammer" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"/></svg><span>2</span></button>
+              <button type="button" data-weapon="bow" class="weapon-choice" aria-label="Bow" title="Bow" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-bow"/></svg><span>3</span></button>
+              <button type="button" data-weapon="staff" class="weapon-choice" aria-label="Staff" title="Staff" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-staff"/></svg><span>4</span></button>
+            </div>
+            <button type="button" data-touch="food" class="hotbar-food" aria-label="Eat food"><svg class="icon" aria-hidden="true"><use href="#icon-food"/></svg><span data-resource="food">2</span></button>
+            <button type="button" data-touch="interact" class="hotbar-extract" aria-label="Extract"><svg class="icon" aria-hidden="true"><use href="#icon-exit"/></svg><span>Extract</span></button>
+          </div>
+        </div>
+      </section>
+      <aside class="expedition-sidebar" aria-label="Your expedition">
+        <section class="expedition-section"><h2>Your expedition</h2><p id="route-label" class="route-label">01 / 05 · The Verdant Wilds</p><div class="ornament-divider" aria-hidden="true"><span>◇</span></div>
+          <div class="objective-row"><svg class="icon" aria-hidden="true"><use href="#icon-crossed"/></svg><span id="objective-text">Defeat 8 creatures</span><span id="kill-text">0 / 8</span></div>
+          <div class="kill-meter" role="progressbar" aria-label="Creatures defeated" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><div id="kill-fill"></div></div>
+          <div class="warden-row"><svg class="icon" aria-hidden="true"><use href="#icon-boss"/></svg><span id="boss-state">Warden sleeps</span></div>
+          <p class="extraction-row"><svg class="icon" aria-hidden="true"><use href="#icon-lock"/></svg><span id="extraction-status">Extraction locked</span></p>
+        </section>
+        <section class="loadout-section"><div class="ornament-divider" aria-hidden="true"><span>◇</span></div><h3>Loadout</h3>
+          <div class="gear-card"><svg class="icon gear-icon" aria-hidden="true"><use href="#icon-sword"/></svg><div class="gear-copy"><p id="weapon-name">Iron sword</p><span id="weapon-detail">Lv. 1 → Steel</span></div><button type="button" id="upgrade-weapon" class="outline-button" title="Upgrade your equipped weapon">Upgrade<small>At a forge</small></button></div>
+          <div class="gear-card"><svg class="icon gear-icon" aria-hidden="true"><use href="#icon-armor"/></svg><div class="gear-copy"><p id="armor-name">Iron armor</p><span id="armor-detail">Lv. 1 → Steel</span></div><button type="button" id="upgrade-armor" class="outline-button" title="Upgrade your armor">Upgrade<small>At a forge</small></button></div>
+          <p class="section-label">Weapon select</p><div class="weapon-selector" role="group" aria-label="Choose weapon">
+            <button type="button" data-weapon="sword" class="weapon-choice active" aria-label="Sword" title="Sword (1)" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#icon-sword"/></svg><span>Sword</span><kbd>1</kbd></button>
+            <button type="button" data-weapon="hammer" class="weapon-choice" aria-label="Hammer" title="Hammer (2)" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"/></svg><span>Hammer</span><kbd>2</kbd></button>
+            <button type="button" data-weapon="bow" class="weapon-choice" aria-label="Bow" title="Bow (3)" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-bow"/></svg><span>Bow</span><kbd>3</kbd></button>
+            <button type="button" data-weapon="staff" class="weapon-choice" aria-label="Staff" title="Staff (4)" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-staff"/></svg><span>Staff</span><kbd>4</kbd></button>
+          </div>
+        </section>
+        <section class="supplies-section"><div class="ornament-divider" aria-hidden="true"><span>◇</span></div><h3>Supplies</h3><div class="supplies-grid">
+          <div class="supply"><svg class="icon wood-icon" aria-hidden="true"><use href="#icon-wood"/></svg><span>Wood</span><strong id="wood-count" data-resource="wood">8</strong></div>
+          <div class="supply"><svg class="icon ore-icon" aria-hidden="true"><use href="#icon-ore"/></svg><span>Ore</span><strong id="ore-count" data-resource="ore">0</strong></div>
+          <div class="supply"><svg class="icon stone-icon" aria-hidden="true"><use href="#icon-stone"/></svg><span>Stone</span><strong id="stone-count" data-resource="stone">6</strong></div>
+          <div class="supply"><svg class="icon food-icon" aria-hidden="true"><use href="#icon-food"/></svg><span>Food</span><strong id="food-count" data-resource="food">2</strong></div>
+        </div><div class="salvage-line"><span><svg class="icon" aria-hidden="true"><use href="#icon-salvage"/></svg>Salvage</span><strong id="salvage" data-resource="salvage">0</strong><span class="gathering-label">Gathering <strong id="gathering-level">1</strong></span></div>
+          <button type="button" data-open-pack class="open-pack-button"><svg class="icon" aria-hidden="true"><use href="#icon-pack"/></svg>Open pack &amp; camp <kbd>B</kbd></button>
+        </section>
+        <section class="field-notes"><div class="ornament-divider" aria-hidden="true"><span>◇</span></div><h3>Field notes</h3><div class="field-note-copy"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg><p>Tap three times for a finisher.<br />Parry frontal hits and bolts; dodge ground blasts.<br />Gather supplies and forge better gear.</p></div></section>
+        <p class="sidebar-footnote">From a dream, into the wild.</p>
+      </aside>
+    </main>
+    <footer class="controls-legend" aria-label="Keyboard controls">
+      <div class="control-group"><span class="movement-keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span>Move</span></div>
+      <div class="control-group"><kbd>J</kbd><span>Attack</span></div><div class="control-group"><kbd>R</kbd><span>Parry</span></div><div class="control-group"><kbd class="wide-key">Space</kbd><span>Dash</span></div><div class="control-group"><kbd>Q</kbd><span>Skill</span></div><div class="control-group"><kbd>F</kbd><span>Food</span></div><div class="control-group"><kbd>B</kbd><span>Pack</span></div><div class="control-group"><kbd>E</kbd><span>Extract</span></div>
+    </footer>
+  </div>
+  <section id="camp-panel" class="camp-panel" role="dialog" aria-modal="true" aria-labelledby="camp-title" hidden>
+    <div class="camp-dialog">
+      <header class="camp-header"><div><p class="eyebrow">A moment by the fire</p><h2 id="camp-title">Your pack &amp; camp</h2></div><button type="button" id="close-camp" class="icon-button" aria-label="Close pack and camp" title="Close (Esc)"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></header>
+      <div class="camp-supplies" aria-label="Supplies in your pack">
+        <div><svg class="icon wood-icon" aria-hidden="true"><use href="#icon-wood"/></svg><span>Wood</span><strong data-resource="wood">8</strong></div><div><svg class="icon stone-icon" aria-hidden="true"><use href="#icon-stone"/></svg><span>Stone</span><strong data-resource="stone">6</strong></div><div><svg class="icon ore-icon" aria-hidden="true"><use href="#icon-ore"/></svg><span>Ore</span><strong data-resource="ore">0</strong></div><div><svg class="icon food-icon" aria-hidden="true"><use href="#icon-food"/></svg><span>Food</span><strong data-resource="food">2</strong></div><div><svg class="icon" aria-hidden="true"><use href="#icon-salvage"/></svg><span>Salvage</span><strong data-resource="salvage">0</strong></div>
+      </div>
+      <p id="craft-status" class="craft-status" role="status" aria-live="polite">Gather supplies in the wild. Build on open ground.</p>
+      <p id="pack-save-status" class="save-status" role="status" aria-live="polite">Progress saves automatically in this browser.</p>
+      <button type="button" id="equipment-button" class="open-pack-button" aria-controls="rpg-menu"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg>Equipment &amp; sigils</button>
+      <div class="camp-columns">
+        <section class="camp-recipes"><h3>Build &amp; prepare</h3>
+          <article class="recipe-card"><svg class="icon recipe-icon" aria-hidden="true"><use href="#icon-fire"/></svg><div><h4>Campfire</h4><p>Rest nearby for faster stamina recovery.</p><p class="recipe-cost">6 wood · 3 stone</p></div><button type="button" data-craft="campfire" class="outline-button">Build</button></article>
+          <article class="recipe-card"><svg class="icon recipe-icon" aria-hidden="true"><use href="#icon-forge"/></svg><div><h4>Field forge</h4><p>Forge stronger weapons and armor nearby.</p><p class="recipe-cost">8 wood · 5 stone · 3 ore</p></div><button type="button" data-craft="forge" class="outline-button">Build</button></article>
+          <article class="recipe-card"><svg class="icon recipe-icon food-icon" aria-hidden="true"><use href="#icon-food"/></svg><div><h4>Hearty meal</h4><p>Health and stamina boost for 120 seconds. Requires a nearby campfire.</p><p class="recipe-cost">2 wood · 1 food</p></div><button type="button" data-craft="meal" class="outline-button">Cook</button></article>
+        </section>
+        <section class="camp-forge"><h3>Forge your gear</h3><p class="forge-hint">Stand near a field forge to upgrade.</p>
+          <article class="forge-card"><svg class="icon" aria-hidden="true"><use href="#icon-sword"/></svg><div><h4>Weapons</h4><p data-upgrade-recipe="weapon" class="recipe-cost">14 salvage · 4 wood · 3 stone · 3 ore</p></div><button type="button" data-upgrade="weapon" class="outline-button">Upgrade</button></article>
+          <article class="forge-card"><svg class="icon" aria-hidden="true"><use href="#icon-armor"/></svg><div><h4>Armor</h4><p data-upgrade-recipe="armor" class="recipe-cost">12 salvage · 2 wood · 4 stone · 2 ore</p></div><button type="button" data-upgrade="armor" class="outline-button">Upgrade</button></article>
+          <div class="food-card"><svg class="icon food-icon" aria-hidden="true"><use href="#icon-food"/></svg><div><h4>Eat from your pack</h4><p>Spend 1 food to recover and gain a food buff.</p></div><button type="button" id="eat-food" class="outline-button">Eat <kbd>F</kbd></button></div>
+          <p class="camp-tip">Plan your next crossing. Each warden guards a waygate; each crossing offers a new relic.</p>
+        </section>
+      </div>
+      <section class="skills-panel" aria-labelledby="skills-title" tabindex="0"><h3 id="skills-title">Weapon mastery &amp; Gathering</h3><p>Your character and each weapon can reach level 150. Train weapons by dealing damage and Gathering by breaking supplies. Your profile progress carries between expeditions.</p><div class="skills-grid">
+          <article class="skill-card" data-skill="sword"><div class="skill-heading"><svg class="icon" aria-hidden="true"><use href="#icon-sword"/></svg><h4>Sword</h4><span data-skill-rank>Lv1 / 150</span></div><div class="skill-progress-line"><span data-skill-xp>0 / 20 XP</span><span data-skill-benefit>+0% weapon damage</span></div><div class="practice-meter" data-skill-meter role="progressbar" aria-label="Sword progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></article>
+          <article class="skill-card" data-skill="hammer"><div class="skill-heading"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"/></svg><h4>Hammer</h4><span data-skill-rank>Lv1 / 150</span></div><div class="skill-progress-line"><span data-skill-xp>0 / 20 XP</span><span data-skill-benefit>+0% weapon damage</span></div><div class="practice-meter" data-skill-meter role="progressbar" aria-label="Hammer progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></article>
+          <article class="skill-card" data-skill="bow"><div class="skill-heading"><svg class="icon" aria-hidden="true"><use href="#icon-bow"/></svg><h4>Bow</h4><span data-skill-rank>Lv1 / 150</span></div><div class="skill-progress-line"><span data-skill-xp>0 / 20 XP</span><span data-skill-benefit>+0% weapon damage</span></div><div class="practice-meter" data-skill-meter role="progressbar" aria-label="Bow progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></article>
+          <article class="skill-card" data-skill="staff"><div class="skill-heading"><svg class="icon" aria-hidden="true"><use href="#icon-staff"/></svg><h4>Staff</h4><span data-skill-rank>Lv1 / 150</span></div><div class="skill-progress-line"><span data-skill-xp>0 / 20 XP</span><span data-skill-benefit>+0% weapon damage</span></div><div class="practice-meter" data-skill-meter role="progressbar" aria-label="Staff progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></article>
+          <article class="skill-card" data-skill="gathering"><div class="skill-heading"><svg class="icon" aria-hidden="true"><use href="#icon-wood"/></svg><h4>Gathering</h4><span data-skill-rank>Rank 0</span></div><div class="skill-progress-line"><span data-skill-xp>0 / 12 XP</span><span data-skill-benefit>+0% gathering yield</span></div><div class="practice-meter" data-skill-meter role="progressbar" aria-label="Gathering progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-skill-fill></i></div></article>
+      </div></section>
+    </div>
+  </section>
+  <!-- RPG menu surface -->
+<!-- Mount this outside .app-shell. Main owns pausing, controls and autosave. -->
+<section id="rpg-menu" class="rpg-menu" role="dialog" aria-modal="true" aria-labelledby="rpg-menu-title" tabindex="-1" hidden>
+  <div class="rpg-window" data-menu-window>
+    <header class="rpg-heading">
+      <button type="button" class="rpg-icon-button" data-menu-back aria-label="Back to main menu" hidden>←</button>
+      <div class="rpg-heading-copy"><p class="rpg-eyebrow" data-menu-eyebrow>The Long Crossing</p><h1 id="rpg-menu-title">THORNWILD</h1></div>
+      <button type="button" class="rpg-icon-button" data-menu-close aria-label="Return to expedition" hidden>×</button>
+    </header>
+    <div class="rpg-profile" data-menu-profile></div>
+    <div class="rpg-wallet" data-menu-wallet aria-label="Your wallet"></div>
+    <div class="rpg-main-layout" data-menu-home>
+      <div class="rpg-menu-intro"><span class="rpg-knot" aria-hidden="true">◇</span><h2>A dream.<br>A world to cross.</h2><p>Forge your path. Find your power.<br>Bring something home.</p><img data-menu-hero alt="" aria-hidden="true" /></div>
+      <nav class="rpg-main-nav" aria-label="Main menu">
+        <button type="button" class="rpg-menu-entry rpg-entry-primary" data-menu-open="expedition"><span><strong>Start Game</strong><small>Continue your journey</small></span><b aria-hidden="true">↗</b></button>
+        <button type="button" class="rpg-menu-entry" data-menu-open="chaos"><span><strong>Online Chaos</strong><small>Co-op &amp; PvP</small></span><b aria-hidden="true">↗</b></button>
+        <button type="button" class="rpg-menu-entry" data-menu-open="credits"><span><strong>Credits</strong><small>From a dream, into the wild</small></span><b aria-hidden="true">↗</b></button>
+        <button type="button" class="rpg-menu-entry" data-menu-open="options"><span><strong>Options</strong><small>Sound, camera &amp; motion</small></span><b aria-hidden="true">↗</b></button>
+        <button type="button" class="rpg-menu-entry" data-menu-open="marketplace"><span><strong>Marketplace</strong><small>Demo storefront · no real charges</small></span><b aria-hidden="true">↗</b></button>
+      </nav>
+    </div>
+    <div class="rpg-content" data-menu-content hidden></div>
+    <footer class="rpg-footer"><p data-menu-message role="status" aria-live="polite"></p><small data-menu-footnote>Your character and wallet are saved in this browser.</small></footer>
+  </div>
+</section>
+  <!-- /RPG menu surface -->
+  <script type="module" src="main.js?v=0.5.1-rewards"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "thornwild",
+  "version": "0.5.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4174 --bind 127.0.0.1 --directory dist",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check dist/main.js && node --check dist/controls.js && node --check dist/renderer.js && node --check dist/animation.js && node --check dist/engine.js && node --check dist/combat.js && node --check dist/combat-art.js && node --check dist/walk-art.js && node --check dist/persistence.js && node --check dist/enemy-animation.js && node --check dist/enemy-art.js && node --check dist/warden-art.js && node --check dist/progression.js && node --check dist/menu-ui.js && node --check dist/rewards-ui.js"
+  }
+}
